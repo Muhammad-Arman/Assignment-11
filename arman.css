@@ -1,51 +1,133 @@
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+    font-size: 24px;
+}
+
+body{
+    background:white;
 }
 
 nav{
-    background-color: #333;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 30px;
+    background:lightblue;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 30px;
 }
 
 .logo{
-    color: white;
-    font-size: 24px;
-    font-weight: bold;
+    font-size:30px;
+    font-weight:bold;
 }
 
-.nav-links{
-    display: flex;
-    list-style: none;
-    gap: 20px;
+.navbar-link{
+    display:flex;
+    list-style:none;
+    gap:20px;
 }
 
-.nav-links a{
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
+.navbar-link a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
 }
 
 .menu-icon{
-    color: white;
-    font-size: 24px;
-    display: none;
+    display:none;
 }
 
-/* Responsive Design */
 
-@media (max-width: 680px){
+.hero{
+    text-align:center;
+    background:#eaf7ff;
+}
 
-    .nav-links{
-        display: none;
+.hero h3{
+    color:#2196f3;
+}
+
+.hero p{
+    max-width:600px;
+    margin: auto;
+}
+
+.hero button{
+    background:lightblue;
+    margin:5px;
+}
+
+.cards-section{
+    text-align: center;
+    padding: 20px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+.skills-section{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.skills{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.skill{
+    background:white;
+    border:1px solid lightblue;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+
+.contact-section{
+    text-align:center;
+    padding:40px 20px;
+    background:#eaf7ff;
+}
+
+.contact-section p{
+    margin-top:10px;
+}
+
+footer{
+    background:lightblue;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+    .navbar-link{
+        display:none;
     }
 
     .menu-icon{
-        display: block;
+        display:block;
+        font-size:22px;
     }
-} 
+
+    .hero h1{
+        font-size:35px;
+    }
+}
